@@ -1,6 +1,3 @@
-> If you're portuguese native speaker or have knowledge of Brazilian Portuguese, please check [this response](https://github.com/mercadopago/sdk-react/discussions/71#discussioncomment-6774790) from [Maicon Alves](https://github.com/maikeg-alves)
-
-
 Next.js is a framework for creating interfaces with React components. Given this, it is possible to use our [React SDK](https://www.mercadopago.com.br/developers/pt/docs/sdks-library/client-side/sdk-js-react-installation) to integrate Bricks - as well as other solutions provided through the React SDK.
 
 However, our SDK was structured for Client Side Rendering while Next.js works by default with Server Side Rendering. So, when using our SDK, you need to take this into account. It is possible to perform this integration using dynamic import - as indicated in the [Next.js documentation](https://nextjs.org/docs/pages/building-your-application/optimizing/lazy-loading#nextdynamic).
